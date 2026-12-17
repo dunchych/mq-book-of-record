@@ -1,88 +1,97 @@
 # Book of record page: channels
-# Schema: IBM MQ REST API (runCommandJSON) parameters objects, as YAML list under 'channels'.
-# Source: MQSC dump (dmpmqcfg -a); user-defined objects only.
-channels:
-- channel: DEV.ADMIN.SVRCONN
-  chltype: SVRCONN
-  certlabl: ''
-  comphdr:
-  - NONE
-  compmsg:
-  - NONE
-  descr: ''
-  discint: 0
-  hbint: 300
-  kaint: AUTO
-  maxinst: 999999999
-  maxinstc: 999999999
-  maxmsgl: 4194304
-  mcauser: ''
-  monchl: QMGR
-  rcvdata: []
-  rcvexit: []
-  scydata: ''
-  scyexit: ''
-  senddata: []
-  sendexit: []
-  sharecnv: 10
-  sslcauth: REQUIRED
-  sslciph: ''
-  sslpeer: ''
-  sslqsr: OPTIONAL
-  trptype: TCP
-- channel: DEV.APP.SVRCONN
-  chltype: SVRCONN
-  certlabl: ''
-  comphdr:
-  - NONE
-  compmsg:
-  - NONE
-  descr: ''
-  discint: 0
-  hbint: 300
-  kaint: AUTO
-  maxinst: 999999999
-  maxinstc: 999999999
-  maxmsgl: 4194304
-  mcauser: app
-  monchl: QMGR
-  rcvdata: []
-  rcvexit: []
-  scydata: ''
-  scyexit: ''
-  senddata: []
-  sendexit: []
-  sharecnv: 10
-  sslcauth: REQUIRED
-  sslciph: ''
-  sslpeer: ''
-  sslqsr: OPTIONAL
-  trptype: TCP
-- channel: NEWSVRCONN
-  chltype: SVRCONN
-  certlabl: ''
-  comphdr:
-  - NONE
-  compmsg:
-  - NONE
-  descr: ''
-  discint: 0
-  hbint: 300
-  kaint: AUTO
-  maxinst: 999999999
-  maxinstc: 999999999
-  maxmsgl: 4194304
-  mcauser: ''
-  monchl: QMGR
-  rcvdata: []
-  rcvexit: []
-  scydata: ''
-  scyexit: ''
-  senddata: []
-  sendexit: []
-  sharecnv: 10
-  sslcauth: REQUIRED
-  sslciph: ''
-  sslpeer: ''
-  sslqsr: OPTIONAL
-  trptype: TCP
+# Items use IBM MQ REST API (runCommandJSON) parameter names; user-defined objects only.
+apiVersion: mqaas.example.com/v1alpha1
+kind: Channels
+metadata:
+  name: channels
+  labels:
+    queueManager: QM1
+    tenant: tenant1
+  annotations:
+    source: mqsc-dump
+spec:
+  items:
+  - channel: DEV.ADMIN.SVRCONN
+    chltype: SVRCONN
+    certlabl: ''
+    comphdr:
+    - NONE
+    compmsg:
+    - NONE
+    descr: ''
+    discint: 0
+    hbint: 300
+    kaint: AUTO
+    maxinst: 999999999
+    maxinstc: 999999999
+    maxmsgl: 4194304
+    mcauser: ''
+    monchl: QMGR
+    rcvdata: []
+    rcvexit: []
+    scydata: ''
+    scyexit: ''
+    senddata: []
+    sendexit: []
+    sharecnv: 10
+    sslcauth: REQUIRED
+    sslciph: ''
+    sslpeer: ''
+    sslqsr: OPTIONAL
+    trptype: TCP
+  - channel: DEV.APP.SVRCONN
+    chltype: SVRCONN
+    certlabl: ''
+    comphdr:
+    - NONE
+    compmsg:
+    - NONE
+    descr: ''
+    discint: 0
+    hbint: 300
+    kaint: AUTO
+    maxinst: 999999999
+    maxinstc: 999999999
+    maxmsgl: 4194304
+    mcauser: app
+    monchl: QMGR
+    rcvdata: []
+    rcvexit: []
+    scydata: ''
+    scyexit: ''
+    senddata: []
+    sendexit: []
+    sharecnv: 10
+    sslcauth: REQUIRED
+    sslciph: ''
+    sslpeer: ''
+    sslqsr: OPTIONAL
+    trptype: TCP
+  - channel: NEWSVRCONN
+    chltype: SVRCONN
+    certlabl: ''
+    comphdr:
+    - NONE
+    compmsg:
+    - NONE
+    descr: ''
+    discint: 0
+    hbint: 300
+    kaint: AUTO
+    maxinst: 999999999
+    maxinstc: 999999999
+    maxmsgl: 4194304
+    mcauser: ''
+    monchl: QMGR
+    rcvdata: []
+    rcvexit: []
+    scydata: ''
+    scyexit: ''
+    senddata: []
+    sendexit: []
+    sharecnv: 10
+    sslcauth: REQUIRED
+    sslciph: ''
+    sslpeer: ''
+    sslqsr: OPTIONAL
+    trptype: TCP

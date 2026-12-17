@@ -1,8 +1,14 @@
 # Book of record page: queue manager
-# Schema: IBM MQ REST API (runCommandJSON) parameters objects, as YAML list under 'qmgr'.
-# Source: MQSC dump (dmpmqcfg -a); user-defined objects only.
-qmgr:
-- qmname: QM1
+# Items use IBM MQ REST API (runCommandJSON) parameter names; user-defined objects only.
+apiVersion: mqaas.example.com/v1alpha1
+kind: QueueManager
+metadata:
+  name: QM1
+  labels:
+    environmnet: DEV
+  annotations:
+    source: mqsc-dump
+spec:
   acctcono: DISABLED
   acctint: 1800
   acctmqi: 'OFF'

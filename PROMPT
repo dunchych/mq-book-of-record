@@ -18,9 +18,23 @@ The full mqsc dump from my dummy QM1 is in the @qmgr_backup.mqsc
 So: use the @qmgr_backup.mqsc as input of QM config, weed out all MQ system objects, 
 and using *command-result.json files as sources of MQ schema, 
 create yaml book of record pages in @repo/ 
-Convert pages structure to yaml array of objects e.g.
-channels:
-- channel:  DEV.APP.SVRCONN
-   chltype: SVRCONN
-   certlabl: ''
-and so on 
+Convert pages structure to yaml similar to this.
+the QueueManager is a singleton. One QM per 1 yaml page. Dont use arrays for QueueManager
+
+apiVersion: mqaas.example.com/v1alpha1   
+kind: Queues                             
+metadata:
+  name: queues
+  labels:
+    queueManager: QM1
+    tenant: tenant1
+  annotations:
+    source: mqsc-dump
+spec:
+  items:
+    - queue: DEV.APP.MODEL.QUEUE
+      type: QMODEL
+      acctq: QMGR
+      ...
+
+
