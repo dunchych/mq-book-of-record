@@ -1,0 +1,26 @@
+I need to create a "book of record" git repo that represents a state of 
+MQ queue manager objects configuration. 
+The structure of the repo is already defined under repo folder with 
+empty "book of record" yaml files per object type. Lets call them pages.
+Only intersted in the following object types:
+qmgr
+queues
+channels
+authinfo
+chlauth
+authreqs
+Only intersted in used defined objects, none of MQ system objects, which should be filtered out.
+I want to use the MQ REST API schema for these pages, but in YAML not JSON.
+There are *result.json files that contain the MQ REST API results for diplay command for all these objects>
+These result files were produced from local dummy qmrg only to show the objects schema used by MQ REST. 
+The real queue managers at the customer dont have REST API enabed yet and I can only get MQSC dump.  
+The full mqsc dump from my dummy QM1 is in the @qmgr_backup.mqsc 
+So: use the @qmgr_backup.mqsc as input of QM config, weed out all MQ system objects, 
+and using *command-result.json files as sources of MQ schema, 
+create yaml book of record pages in @repo/ 
+Convert pages structure to yaml array of objects e.g.
+channels:
+- channel:  DEV.APP.SVRCONN
+   chltype: SVRCONN
+   certlabl: ''
+and so on 

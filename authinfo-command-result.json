@@ -1,0 +1,93 @@
+{
+  "commandResponse": [
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "",
+        "alttime": "17.05.54",
+        "ldapuser": "",
+        "ldappwd": "",
+        "conname": "",
+        "authinfo": "SYSTEM.DEFAULT.AUTHINFO.CRLLDAP",
+        "altdate": "2026-11-10",
+        "authtype": "CRLLDAP"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "basedng": "",
+        "chckclnt": "REQUIRED",
+        "ldapuser": "",
+        "ldappwd": "",
+        "classgrp": "",
+        "authormd": "OS",
+        "findgrp": "",
+        "usrfield": "",
+        "shortusr": "",
+        "altdate": "2026-11-10",
+        "authtype": "IDPWLDAP",
+        "descr": "",
+        "basednu": "",
+        "alttime": "17.05.54",
+        "conname": "",
+        "grpfield": "",
+        "classusr": "",
+        "seccomm": "NO",
+        "chcklocl": "OPTIONAL",
+        "adoptctx": "YES",
+        "faildlay": 1,
+        "nestgrp": "NO",
+        "authinfo": "SYSTEM.DEFAULT.AUTHINFO.IDPWLDAP"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "",
+        "chckclnt": "REQDADM",
+        "alttime": "17.05.54",
+        "chcklocl": "OPTIONAL",
+        "adoptctx": "YES",
+        "faildlay": 1,
+        "authinfo": "SYSTEM.DEFAULT.AUTHINFO.IDPWOS",
+        "authenmd": "OS",
+        "altdate": "2026-11-10",
+        "authtype": "IDPWOS"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "",
+        "ocspurl": "",
+        "alttime": "17.05.54",
+        "authinfo": "SYSTEM.DEFAULT.AUTHINFO.OCSP",
+        "altdate": "2026-11-10",
+        "authtype": "OCSP"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "",
+        "chckclnt": "REQDADM",
+        "alttime": "19.09.05",
+        "chcklocl": "OPTIONAL",
+        "adoptctx": "YES",
+        "faildlay": 1,
+        "authinfo": "DEV.AUTHINFO",
+        "authenmd": "OS",
+        "altdate": "2026-12-09",
+        "authtype": "IDPWOS"
+      }
+    }
+  ],
+  "overallReasonCode": 0,
+  "overallCompletionCode": 0
+}

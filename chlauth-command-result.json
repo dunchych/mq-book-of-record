@@ -1,0 +1,111 @@
+{
+  "commandResponse": [
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Allow admin as MQ-admin",
+        "mcauser": "mqm",
+        "usersrc": "MAP",
+        "chckclnt": "ASQMGR",
+        "address": "",
+        "alttime": "19.09.05",
+        "custom": "",
+        "type": "USERMAP",
+        "clntuser": "admin",
+        "altdate": "2026-12-09",
+        "chlauth": "DEV.ADMIN.SVRCONN"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Allows admins on ADMIN channel",
+        "userlist": ["nobody"],
+        "warn": "NO",
+        "alttime": "19.09.05",
+        "custom": "",
+        "type": "BLOCKUSER",
+        "altdate": "2026-12-09",
+        "chlauth": "DEV.ADMIN.SVRCONN"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Allows connection via APP channel",
+        "usersrc": "CHANNEL",
+        "chckclnt": "REQUIRED",
+        "address": "*",
+        "alttime": "19.09.05",
+        "custom": "",
+        "type": "ADDRESSMAP",
+        "altdate": "2026-12-09",
+        "chlauth": "DEV.APP.SVRCONN"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Default rule to allow MQ Explorer access",
+        "usersrc": "CHANNEL",
+        "chckclnt": "ASQMGR",
+        "address": "*",
+        "alttime": "17.05.54",
+        "custom": "",
+        "type": "ADDRESSMAP",
+        "altdate": "2026-11-10",
+        "chlauth": "SYSTEM.ADMIN.SVRCONN"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Default rule to disable all SYSTEM channels",
+        "warn": "NO",
+        "usersrc": "NOACCESS",
+        "address": "*",
+        "alttime": "17.05.54",
+        "custom": "",
+        "type": "ADDRESSMAP",
+        "altdate": "2026-11-10",
+        "chlauth": "SYSTEM.*"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Back-stop rule - Blocks everyone",
+        "warn": "NO",
+        "usersrc": "NOACCESS",
+        "address": "*",
+        "alttime": "19.09.05",
+        "custom": "",
+        "type": "ADDRESSMAP",
+        "altdate": "2026-12-09",
+        "chlauth": "*"
+      }
+    },
+    {
+      "completionCode": 0,
+      "reasonCode": 0,
+      "parameters": {
+        "descr": "Default rule to disallow privileged users",
+        "userlist": ["*MQADMIN"],
+        "warn": "NO",
+        "alttime": "17.05.54",
+        "custom": "",
+        "type": "BLOCKUSER",
+        "altdate": "2026-11-10",
+        "chlauth": "*"
+      }
+    }
+  ],
+  "overallReasonCode": 0,
+  "overallCompletionCode": 0
+}

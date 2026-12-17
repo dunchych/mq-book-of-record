@@ -1,0 +1,12 @@
+# Book of record page: authentication information
+# Schema: IBM MQ REST API (runCommandJSON) parameters objects, as YAML list under 'authinfo'.
+# Source: MQSC dump (dmpmqcfg -a); user-defined objects only.
+authinfo:
+- authinfo: DEV.AUTHINFO
+  authtype: IDPWOS
+  adoptctx: 'YES'
+  authenmd: OS
+  chckclnt: REQDADM
+  chcklocl: OPTIONAL
+  descr: ''
+  faildlay: 1

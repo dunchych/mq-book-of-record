@@ -1,0 +1,9 @@
+{"error": [{
+  "msgId": "MQWB0107E",
+  "action": "Resubmit the request using the correct format and syntax.",
+  "completionCode": 0,
+  "reasonCode": 0,
+  "type": "rest",
+  "message": "MQWB0107E: Unable to parse the request data due to exception 'Invalid UTF-8 start byte 0x80'.",
+  "explanation": "The REST API request failed as the data in the request payload could not be parsed."
+}]}

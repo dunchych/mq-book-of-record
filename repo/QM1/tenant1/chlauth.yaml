@@ -1,0 +1,41 @@
+# Book of record page: channel authentication records
+# Schema: IBM MQ REST API (runCommandJSON) parameters objects, as YAML list under 'chlauth'.
+# Source: MQSC dump (dmpmqcfg -a); user-defined objects only.
+chlauth:
+- chlauth: DEV.ADMIN.SVRCONN
+  type: USERMAP
+  address: ''
+  chckclnt: ASQMGR
+  clntuser: admin
+  custom: ''
+  descr: Allow admin as MQ-admin
+  mcauser: mqm
+  usersrc: MAP
+- chlauth: DEV.ADMIN.SVRCONN
+  type: BLOCKUSER
+  custom: ''
+  descr: Allows admins on ADMIN channel
+  userlist:
+  - nobody
+  warn: 'NO'
+- chlauth: DEV.APP.SVRCONN
+  type: ADDRESSMAP
+  address: '*'
+  chckclnt: REQUIRED
+  custom: ''
+  descr: Allows connection via APP channel
+  usersrc: CHANNEL
+- chlauth: '*'
+  type: ADDRESSMAP
+  address: '*'
+  custom: ''
+  descr: Back-stop rule - Blocks everyone
+  usersrc: NOACCESS
+  warn: 'NO'
+- chlauth: '*'
+  type: BLOCKUSER
+  custom: ''
+  descr: Default rule to disallow privileged users
+  userlist:
+  - '*MQADMIN'
+  warn: 'NO'

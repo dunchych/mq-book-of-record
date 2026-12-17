@@ -1,0 +1,29 @@
+{
+  "commandResponse": [{
+    "completionCode": 0,
+    "reasonCode": 0,
+    "parameters": {
+      "enttype": "PRINCIPAL",
+      "profile": "Q1",
+      "objtype": "QUEUE",
+      "entity": "mqm",
+      "authlist": [
+        "BROWSE",
+        "CHG",
+        "CLR",
+        "DLT",
+        "DSP",
+        "GET",
+        "INQ",
+        "PUT",
+        "PASSALL",
+        "PASSID",
+        "SET",
+        "SETALL",
+        "SETID"
+      ]
+    }
+  }],
+  "overallReasonCode": 0,
+  "overallCompletionCode": 0
+}
