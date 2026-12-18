@@ -6,7 +6,7 @@ metadata:
   name: chlauth
   labels:
     queueManager: QM1
-    tenant: tenant1
+    tenant: mq-app-id
   annotations:
     source: mqsc-dump
 spec:

@@ -5,7 +5,8 @@ kind: QueueManager
 metadata:
   name: QM1
   labels:
-    environmnet: DEV
+    queueManager: QM1
+    tenant: mq-app-id
   annotations:
     source: mqsc-dump
 spec:

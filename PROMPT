@@ -18,8 +18,11 @@ The full mqsc dump from my dummy QM1 is in the @qmgr_backup.mqsc
 So: use the @qmgr_backup.mqsc as input of QM config, weed out all MQ system objects, 
 and using *command-result.json files as sources of MQ schema, 
 create yaml book of record pages in @repo/ 
-Convert pages structure to yaml similar to this.
-the QueueManager is a singleton. One QM per 1 yaml page. Dont use arrays for QueueManager
+Convert pages structure to yaml similar to the sample at the bottom.
+Create a special tenant mq-app-id for objects owned by MQ admin team.
+Move qmgr, authinfo and chlauth to this tenant. 
+The QueueManager is a singleton. One QM per 1 yaml page. 
+Dont use arrays for QueueManager
 
 apiVersion: mqaas.example.com/v1alpha1   
 kind: Queues                             
