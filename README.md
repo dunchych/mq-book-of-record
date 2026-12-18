@@ -28,6 +28,7 @@ Move qmgr, authinfo and chlauth to this tenant.
 The QueueManager is a singleton. One QM per 1 yaml page.
 Dont use arrays for QueueManager
 
+```
 apiVersion: mqaas.example.com/v1alpha1
 kind: Queues
 metadata:
@@ -43,3 +44,4 @@ spec:
       type: QMODEL
       acctq: QMGR
       ...
+```
