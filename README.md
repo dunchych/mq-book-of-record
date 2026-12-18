@@ -1,4 +1,5 @@
-This repo contains a proptotype MQ book of record at repo folder.
+## MQ Book of Record Prototype
+This repo contains a prototype MQ book of record at `repo` folder.
 It was generatded from the output of dmpmqcfg command using the prompt below
 
 PROMPT:
